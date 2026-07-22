@@ -1,3 +1,11 @@
 # card-character-FIRST
 # 🛡️Ronaldo (Tank)
 <img width="190" height="265" alt="char2" src="https://github.com/user-attachments/assets/614d2f9a-15eb-4b16-b54a-8bad1ad389e8" />
+
+---
+
+# 🗡️Messi (Assassin)
+<img width="190" height="265" alt="char1" src="https://github.com/user-attachments/assets/6b52c24f-9a33-4d6c-b380-119283b93231" />
+
+---
+
