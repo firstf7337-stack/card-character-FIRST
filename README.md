@@ -9,3 +9,8 @@
 
 ---
 
+# 🏹Neymar (Archer)
+<img width="190" height="265" alt="char3" src="https://github.com/user-attachments/assets/99ec4b52-39b1-4d84-a860-9a9a066829c3" />
+
+---
+
