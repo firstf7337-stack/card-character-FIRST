@@ -14,3 +14,7 @@
 
 ---
 
+# 🔮Yamal (Mage)
+<img width="190" height="265" alt="char4" src="https://github.com/user-attachments/assets/4d8820e5-9535-4bb0-a0be-962516696963" />
+
+---
